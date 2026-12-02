@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess my Number</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <main>
+        <label for="range">Select a range:</label>
+        <select id="range">
+            <option value="10">1-10</option>
+            <option value="50">1-50</option>
+            <option value="100">1-100</option>
+            <option value="500">1-500</option>
+            <option value="1000">1-1000</option>
+            <option value="1000000000">1-1000000000 &#40;one billion&#41;</option>
+
+
+        </select>
+        <p id="highLow"></p><br><br>
+
+        <input type="number" id="guess"><br><br>
+        <button type="submit" id="submitButton">Submit</button><br><br>
+        <div id="numberButtons"><button id="0">0</button><button id="1">1</button><button id="2">2</button><button
+                id="3">3</button><button id="4">4</button><button id="5">5</button><button id="6">6</button><button
+                id="7">7</button><button id="8">8</button><button id="9">9</button></div>
+                <p>Welcome to the Guess My Number game! </p><p>Instructions:</p><p>1. Select a range from the dropdown menu.</p><p>2. Enter your guess
+                in the input field or use the number buttons.</p><p>3. Click the Submit button to check your guess.</p><p>4. The game will tell
+                you if your guess is too high, too low, or correct.</p><p>5. Keep guessing until you find the correct number!</p><p></p><p>Good luck!</p>
+    </main>
+</body>
+<script src="script.js"></script>
+
+</html>
